@@ -70,14 +70,14 @@
 ## 💼 Experience
 
 **DevOps Engineer — Hisan Labs Private Limited, Pune**
-*July 2025 – Present*
+*December 2024 – Present*
 
 * Provision and manage AWS infrastructure using **Terraform**, including EC2, VPC, IAM, S3, RDS, Route 53, ALB, Auto Scaling, and CloudWatch.
 * Work with **AWS networking**, including public/private subnets, NAT Gateway, Internet Gateway, route tables, and security groups.
 * Build and manage **Docker images** and deploy containerized applications using **Kubernetes and Amazon EKS**.
 * Implement and maintain **CI/CD pipelines using Jenkins and GitHub**.
 * Integrate **SonarQube** into CI/CD workflows for static code analysis.
-* Monitor infrastructure and applications using **CloudWatch and Datadog**.
+* Monitor infrastructure and applications using **CloudWatch**.
 * Troubleshoot deployment and Kubernetes issues using **Jenkins logs, Linux logs, kubectl logs, and kubectl describe**.
 
 ---
